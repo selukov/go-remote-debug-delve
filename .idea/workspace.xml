@@ -1,80 +1,124 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="a1cf7792-78b7-4f06-9994-902781f96e24" name="Default Changelist" comment="" />
+    <list default="true" id="a1cf7792-78b7-4f06-9994-902781f96e24" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Makefile" beforeDir="false" afterPath="$PROJECT_DIR$/Makefile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker/debug/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/docker/debug/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker/debug/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker/debug/docker-compose.yml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="GOROOT" path="/usr/local/Cellar/go/1.14/libexec" />
+  <component name="GOROOT" url="file://$USER_HOME$/go/go1.22.4" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GoLibraries">
+    <option name="indexEntireGoPath" value="true" />
+  </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="xshsf478" />
   </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
   <component name="ProjectId" id="1eUzBkAPB5dK26hyK1hkSJuo5Ou" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">
-    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
-    <property name="WebServerToolWindowFactoryState" value="false" />
-    <property name="go.import.settings.migrated" value="true" />
-    <property name="go.sdk.automatically.set" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
-    <property name="node.js.detected.package.eslint" value="true" />
-    <property name="node.js.detected.package.tslint" value="true" />
-    <property name="node.js.path.for.package.eslint" value="project" />
-    <property name="node.js.path.for.package.tslint" value="project" />
-    <property name="node.js.selected.package.eslint" value="(autodetect)" />
-    <property name="node.js.selected.package.tslint" value="(autodetect)" />
-  </component>
-  <component name="RunManager">
-    <configuration name="Remote" type="GoRemoteDebugConfigurationType" factoryName="Go Remote" show_console_on_std_err="true" show_console_on_std_out="true">
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Go Build.go build main.go.executor": "Run",
+    "Go Remote.Remote.executor": "Debug",
+    "RunOnceActivity.GoLinterPluginOnboardingV2": "true",
+    "RunOnceActivity.GoLinterPluginStorageMigration": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.go.analysis.ui.options.defaults": "true",
+    "RunOnceActivity.go.formatter.settings.were.checked": "true",
+    "RunOnceActivity.go.migrated.go.modules.settings": "true",
+    "RunOnceActivity.go.modules.go.list.on.any.changes.was.set": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "go.import.settings.migrated": "true",
+    "go.sdk.automatically.set": "true",
+    "last_opened_file_path": "/home/andrew/distr/github_copy/go-remote-debug-delve",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.goide.configuration.GoLibrariesConfigurableProvider",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Go Remote.Remote">
+    <configuration name="go build main.go" type="GoApplicationRunConfiguration" factoryName="Go Application" temporary="true" nameIsGenerated="true">
+      <module name="go-remote-debug-delve" />
+      <working_directory value="$PROJECT_DIR$" />
+      <go_parameters value="-gcflags &quot;all=-N -l&quot;" />
+      <envs>
+        <env name="CGO_ENABLED" value="0" />
+      </envs>
+      <kind value="FILE" />
+      <directory value="$PROJECT_DIR$" />
+      <filePath value="$PROJECT_DIR$/main.go" />
       <method v="2" />
     </configuration>
+    <configuration name="Remote" type="GoRemoteDebugConfigurationType" factoryName="Go Remote" show_console_on_std_err="true" show_console_on_std_out="true">
+      <option name="disconnectOption" value="STOP" />
+      <disconnect value="STOP" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Go Build.go build main.go" />
+      <item itemvalue="Go Remote.Remote" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Go Build.go build main.go" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-gosdk-72a9cf600ed8-dfa3e7267ae0-org.jetbrains.plugins.go.sharedIndexes.bundled-GO-253.32098.107" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-GO-253.32098.107" />
+      </set>
+    </attachedChunks>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <created>1778680111406</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1778680111406</updated>
+    </task>
+    <servers />
+  </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
-  <component name="WindowStateProjectService">
-    <state x="184" y="82" width="1093" height="701" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1594391351275">
-      <screen x="0" y="23" width="1440" height="795" />
-    </state>
-    <state x="184" y="82" width="1093" height="701" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.23.1440.795@0.23.1440.795" timestamp="1594391351275" />
-    <state width="1398" height="253" key="GridCell.Tab.0.bottom" timestamp="1594397655129">
-      <screen x="0" y="23" width="1440" height="795" />
-    </state>
-    <state width="1398" height="253" key="GridCell.Tab.0.bottom/0.23.1440.795@0.23.1440.795" timestamp="1594397655129" />
-    <state width="1398" height="253" key="GridCell.Tab.0.center" timestamp="1594397655128">
-      <screen x="0" y="23" width="1440" height="795" />
-    </state>
-    <state width="1398" height="253" key="GridCell.Tab.0.center/0.23.1440.795@0.23.1440.795" timestamp="1594397655128" />
-    <state width="1398" height="253" key="GridCell.Tab.0.left" timestamp="1594397655128">
-      <screen x="0" y="23" width="1440" height="795" />
-    </state>
-    <state width="1398" height="253" key="GridCell.Tab.0.left/0.23.1440.795@0.23.1440.795" timestamp="1594397655128" />
-    <state width="1398" height="253" key="GridCell.Tab.0.right" timestamp="1594397655129">
-      <screen x="0" y="23" width="1440" height="795" />
-    </state>
-    <state width="1398" height="253" key="GridCell.Tab.0.right/0.23.1440.795@0.23.1440.795" timestamp="1594397655129" />
-    <state width="1398" height="253" key="GridCell.Tab.1.bottom" timestamp="1594397655130">
-      <screen x="0" y="23" width="1440" height="795" />
-    </state>
-    <state width="1398" height="253" key="GridCell.Tab.1.bottom/0.23.1440.795@0.23.1440.795" timestamp="1594397655130" />
-    <state width="1398" height="253" key="GridCell.Tab.1.center" timestamp="1594397655130">
-      <screen x="0" y="23" width="1440" height="795" />
-    </state>
-    <state width="1398" height="253" key="GridCell.Tab.1.center/0.23.1440.795@0.23.1440.795" timestamp="1594397655130" />
-    <state width="1398" height="253" key="GridCell.Tab.1.left" timestamp="1594397655129">
-      <screen x="0" y="23" width="1440" height="795" />
-    </state>
-    <state width="1398" height="253" key="GridCell.Tab.1.left/0.23.1440.795@0.23.1440.795" timestamp="1594397655129" />
-    <state width="1398" height="253" key="GridCell.Tab.1.right" timestamp="1594397655130">
-      <screen x="0" y="23" width="1440" height="795" />
-    </state>
-    <state width="1398" height="253" key="GridCell.Tab.1.right/0.23.1440.795@0.23.1440.795" timestamp="1594397655130" />
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VgoProject">
+    <integration-enabled>false</integration-enabled>
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -82,7 +126,7 @@
         <line-breakpoint enabled="true" type="DlvLineBreakpoint">
           <url>file://$PROJECT_DIR$/main.go</url>
           <line>11</line>
-          <option name="timeStamp" value="3" />
+          <option name="timeStamp" value="43" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
